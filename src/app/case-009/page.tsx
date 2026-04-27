@@ -7,11 +7,11 @@ import { statusColor } from "@/lib/adrs";
 
 export const metadata: Metadata = {
   title: "Case 009: Writing for the Future — Voice, AI, and the Inheritance — YY Method™ Home Edition",
-  description: "14 ADRs documenting the meta-decision behind all public-facing work: writing for children and grandchildren across four surfaces, five AI scars derived from live experience, the four-quest training arc, and the multi-generational corpus architecture.",
+  description: "15 ADRs documenting the meta-decision behind all public-facing work: writing for children and grandchildren across four surfaces, five AI scars derived from live experience, the four-quest training arc, the multi-generational corpus architecture, and the registry invariant: Rejected cases are never superseded.",
   authors: [{ name: "Ben Chan" }],
   openGraph: {
     title: "Case 009: Writing for the Future — Voice, AI, and the Inheritance — YY Method™ Home Edition",
-    description: "14 ADRs: YouTube origin, primary audience declaration, four-surface architecture, five AI scars, the writing coach corridor, the AI fast, four quests as training program, and the inheritance architecture.",
+    description: "15 ADRs: YouTube origin, primary audience declaration, four-surface architecture, five AI scars, the writing coach corridor, the AI fast, four quests as training program, the inheritance architecture, and the registry invariant: Rejected cases are never superseded.",
     url: "https://home.yymethod.com/case-009",
     siteName: "YY Method™ Home Edition",
     type: "article",
@@ -74,7 +74,7 @@ export default function Case009Page() {
               { layer: "Architecture", adrs: "C9-002 – C9-003", note: "Primary audience declared. Four surfaces maintained in parallel, each doing what the others cannot." },
               { layer: "Scars", adrs: "C9-004 – C9-009", note: "Five AI scars from live experience: smoothing, accountability, drift, muscle formation, and Level 5." },
               { layer: "Method", adrs: "C9-010 – C9-011", note: "The AI fast as recovery. The four quests as training program. Q4 is the exam." },
-              { layer: "Inheritance", adrs: "C9-012 – C9-014", note: "What compounds across generations. Case 003 as scar. This case as the reasoning chain made visible." },
+              { layer: "Inheritance", adrs: "C9-012 – C9-015", note: "What compounds across generations. Case 003 as rejected predecessor. This case as the reasoning chain made visible. Registry invariant: Rejected cases are never superseded." },
             ].map((item) => (
               <div key={item.layer} className="space-y-1">
                 <div className="space-y-0.5">
