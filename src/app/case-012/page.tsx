@@ -6,12 +6,14 @@ import { adrsCase012, type ADRCase012Domain } from "@/lib/adrs-case-012";
 import { statusColor } from "@/lib/adrs";
 
 export const metadata: Metadata = {
-  title: "Case 012: Violin Stand Partner — YY Method™ Home Edition",
-  description: "42 ADRs documenting Violin Stand Partner: rejecting the generic AI violin coach, preserving teacher authority, one five-minute page turn, visible memory, source provenance, Approved Compacts, deterministic authorization, and First Response as a protective layer.",
+  title: "Case 012: Violin Stand Partner / Violin for Parents — YY Method™ Home Edition",
+  description:
+    "42 ADRs documenting the historical Violin Stand Partner reasoning archive behind the current Violin for Parents product: bounded AI, parent support, teacher authority, source provenance, and human judgment.",
   authors: [{ name: "Ben Chan" }],
   openGraph: {
-    title: "Case 012: Violin Stand Partner — YY Method™ Home Edition",
-    description: "A public reasoning archive for building a human-judgment system between violin lessons.",
+    title: "Case 012: Violin Stand Partner / Violin for Parents",
+    description:
+      "A public reasoning archive for the current Violin for Parents product and its human-judgment boundaries.",
     url: "https://home.yymethod.com/case-012",
     siteName: "YY Method™ Home Edition",
     type: "article",
@@ -45,6 +47,11 @@ export default function Case012Page() {
         <p className="text-sm text-muted-foreground">
           In Progress. Public reasoning draft; production implementation and private forensic registry intentionally withheld.
         </p>
+        <p className="text-sm text-muted-foreground">
+          Current public product name: <strong className="text-foreground">Violin for Parents</strong>. This archive
+          preserves the original Violin Stand Partner decision record where that name is part of the historical source
+          identity.
+        </p>
       </div>
 
       <Separator />
@@ -52,7 +59,9 @@ export default function Case012Page() {
       <Card className="border-amber-500/20 bg-amber-500/5">
         <CardContent className="pt-4 pb-4">
           <p className="text-xs text-amber-400 font-mono leading-relaxed">
-            Violin Stand Partner was not created by asking AI to design a violin app. It emerged from human judgments about where AI should help, where it should stop, what evidence it should preserve, and which product obligations had not earned the right to exist.
+            Violin Stand Partner, now publicly surfaced as Violin for Parents, was not created by asking AI to design a
+            violin app. It emerged from human judgments about where AI should help, where it should stop, what evidence
+            it should preserve, and which product obligations had not earned the right to exist.
           </p>
         </CardContent>
       </Card>
